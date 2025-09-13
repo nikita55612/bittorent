@@ -1,0 +1,27 @@
+**Task:** Refactor the following Rust (v1.88.0, 2025-06-23) code according to the listed guidelines. Apply only the points relevant to the given task (any unnecessary points may be removed before execution).
+>
+**Refactoring & Improvement Guidelines:**
+>
+1. **Code Readability:** Improve code clarity by using descriptive variable, function, and type names; format code according to `rustfmt` standards.
+2. **Idiomatic Rust:** Use Rust idioms and best practices (e.g., `Option`/`Result`, pattern matching, iterators, slices, borrowing over cloning).
+3. **Error Handling:** Replace `unwrap()` and `expect()` with safe and meaningful error handling where appropriate.
+4. **Performance Optimization:** Minimize unnecessary allocations, avoid excessive cloning, prefer stack allocation when possible, and optimize loops with iterators.
+5. **Memory Safety:** Ensure safe usage of references, lifetimes, and avoid potential data races or unsafe code unless strictly necessary (with clear justification).
+6. **Concurrency & Parallelism:** If applicable, use `async`/`await`, `tokio`, `rayon`, or other safe concurrency patterns to improve performance.
+7. **Modularity & Structure:** Split large functions into smaller, cohesive ones; reorganize code into modules and crates for maintainability.
+8. **Type System Usage:** Leverage Rust’s strong type system to prevent runtime errors (e.g., using newtypes, enums instead of magic constants).
+9. **Testing:** Add or improve unit tests, integration tests, and property-based tests (`proptest`) to verify correctness.
+10. **Documentation:** Add or update doc comments (`///`) for all public items, using the **\[LANGUAGE]** for documentation text (replace `[LANGUAGE]` with `"English"` or `"Russian"` as needed). Include usage examples when possible.
+11. **Consistency:** Ensure consistent code style, naming conventions, and logical flow throughout the codebase.
+12. **Dependency Review:** Remove unused dependencies, update outdated crates, and ensure security patches are applied.
+13. **Safety with `unsafe`:** If `unsafe` is used, clearly document its purpose, risks, and guarantees, and minimize its scope.
+14. **Feature Flags:** Use Cargo feature flags to make optional functionality configurable at compile time.
+15. **Logging & Debugging:** Add appropriate logging (`log`, `tracing`) for better observability, but avoid excessive noise in production builds.
+**Additional Instructions:**
+* Explain the applied changes in detail.
+* Show before-and-after code snippets where applicable.
+* Write the final response **in Russian**.
+**Code to Refactor:**
+```rust
+// Paste your Rust code here
+```

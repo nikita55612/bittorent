@@ -1,0 +1,32 @@
+[package]
+name = "bittorent"
+version = "0.1.0"
+edition = "2024"
+
+#tokio features:
+# fs
+# io-std
+# io-util
+# macros
+# net
+# parking_lot
+# process
+# rt
+# rt-multi-thread
+# signal
+# sync
+# time
+
+[dependencies]
+tokio = { version = "1", features = ["macros", "sync", "parking_lot", "io-util", "net", "time", "rt-multi-thread"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+bendy = "0.3"
+reqwest = "0.12"
+bytes = "1"
+rand = "0.9"
+sha1 = "0.10"
+sha2 = "0.10"
+hex = "0.4"
+base32 = "0.5.1"
+percent-encoding = "2"
+thiserror = "2"
